@@ -175,7 +175,7 @@ h3{
         const password = document.getElementById('psw').value;
         
         if (username == "admin" && password == "admin"){
-                window.location.href = "/home/index.html?accesskey=NJ**kdfi8034JFJpeoi34(*)dfaegdaOUH:OJHI:U;oijf9u090k";
+                window.location.href = "home/index.html?accesskey=NJ**kdfi8034JFJpeoi34(*)dfaegdaOUH:OJHI:U;oijf9u090k";
         }
         else{
             rando.style.display = 'block'
