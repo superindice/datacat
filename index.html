@@ -1,10 +1,7 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
      <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-     <meta name="description" content="On Datacat, you will find programs that we develop, and (coming soon) some access to our new CISM RPC supercomputers for cheap, and some arduino based custom computer builds, we are a non-profit and would love your support, email us in the about section for support. Thanks for your time!">
-     <meta name="google-site-verification" content="e4U6Pr5jLZB1UNWvHEWvBCA-5ixfsDje0uPJCaoFLCU" />
-
     <title>Datacat</title>
     
     <link rel="icon" href="https://superindice.github.io/datacat/images/favicon.ico">
@@ -38,140 +35,155 @@ body{
 
     font-family: sans-serif;
 }
-
-h3{
-    position: relative;
-    top:100px;
-}
-#usr{
-    border-radius: 20px;
-    border-color: black;
-    border-style:solid;
-    width: 310px;
-    margin-bottom: 30px;
-    height:40px;
-    font-size: 18px;
-    padding-left:10px;
+#menu{
+   position: relative;
+   top: 80px;
+   display: flex; 
+   justify-content: center; 
+   align-items: center;
 
 }
-#psw{
-    border-radius: 20px;
-    border-color: black;
-    border-style:solid;
-    width: 310px;
-    margin-bottom: 30px;
-    height:40px;
-    font-size: 18px;
-    padding-left:10px;
+#home{
+    background:none;
+    border-bottom: solid;
+    color: lime;
+    border-color: lime;
+    border-left: 0;
+    border-right: 0;
+    border-top-color: black;
+    border-top: solid;
+    font-size: 1.1rem;
+    margin-right: 10px;
 }
-#sub{
-    border-radius: 20px;
+.menub{
+    background:none;
+    border-bottom: solid;
+    color: black;
     border-color: black;
-    border-style:solid;
-    width:320px;
-    height:40px;
-}
-#usr-psw{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    align-items: center;
-    border-style:solid;
-    border-color:black;
-    width:310px;
-    padding-bottom: 30px;
-    padding-left: 30px;
-    padding-right: 30px;
-    border-radius: 20px;
-    margin: 0 auto;   /* <— centers the box horizontally */
-    position: relative;
-    top: 140px; 
-    
-   
+    border-left: 0;
+    border-right: 0;
+    border-top-color: black;
+    border-top: solid;
+    font-size: 1.1rem;
+    margin-left: 10px;
+    margin-right: 10px;
     
 }
-#pd{
-    font-size: 4rem;
-    position:relative;
-
+.menub:hover{
+    background:none;
+    border-bottom: solid;
+    color: hsl(0, 0%, 20%);
+    border-color: hsl(0, 0%, 20%);
+    border-left: 0;
+    border-right: 0;
+    border-top-color: hsl(0, 0%, 20%);
+    border-top: solid;
+    font-size: 1.1rem;
+    margin-left: 10px;
+    margin-right: 10px;
 }
-#incorrect{
-    background-color: red;
+#home:hover{
+    background:none;
+    border-bottom: solid;
+    color: rgb(22, 223, 22);
+    border-color: rgb(22, 223, 22);
+    border-left: 0;
+    border-right: 0;
+    border-top-color: rgb(22, 223, 22);
+    border-top: solid;
+    font-size: 1.1rem;
+    margin-right: 10px;
+}
+#inds{
+    font-family:Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 150px;
+}
+#ultisearch{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   border-color:black;
+   border-width: 5px;
+   border-style: solid;
+   border-radius: 10px;
+   width: 290px;
+   height: 400px;
+   position: absolute;
+   top:220px;
+   left:1rem;
+   font-family: Arial, Helvetica, sans-serif;
+}
+#wco{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   border-color:black;
+   border-width: 5px;
+   border-style: solid;
+   border-radius: 10px;
+   width: 290px;
+   height: 400px;
+   position: absolute;
+   top:220px;
+   left:21rem;
+   font-family:Arial, Helvetica, sans-serif;
+}
+.down{
+    position: relative;
+    top:20px;
+    width: 17rem;
+    height: 40px;
+    border-radius: 20px;
+    background-color: black;
     color:white;
-    width:190;
+    font-size: 1rem;
+    border: none;
+}
+.para{
     position: relative;
-    top: -20px;
-    margin-bottom:20px;
-    display: none;
+    top:10px;
 }
-#textin{
-    font-size:12px;
-    padding-left:8px;
-    padding-right:8px;
+.pt{
+  position: relative;
+  width:250px;
+  top:10px;
+}
 
-}
      </style>
 </head>
 <body>
 
+
+       
     <div id="flexs">
-  <h1 id="header">Datacat       Page under development, username and password is admin</h1>  
+  <h1 id="header">Datacat</h1>  
     <img id="dclogo" src="https://superindice.github.io/datacat/images/dclogo.png">
-          <br>
-          <div id="usr-psw">
-            <h1 id="pd">Login</h1>
-            <div id="incorrect"><h4 id="textin">Incorrect Username and/or Password</h4></div>
-            <form id="usrform">
-          <input id="usr" type="text" placeholder="Username" required>
-          <br>
-          <input id="psw" type="password" placeholder="Password" required>
-          <br>
-          <input type="submit" id="sub" value="Login">
-      </form>    
-</div>
-<script>
-    var rando = document.getElementById('incorrect')
-
-    document.getElementById('usrform').addEventListener('submit', function(event) {
-        // Prevent the default form submission behavior (page reload)
-        event.preventDefault();
-
-        // Get the input field's value
-        const username = document.getElementById('usr').value;
-        const password = document.getElementById('psw').value;
+     
+        </div>
+       <div id="menu">
         
-        if (username == "admin" && password == "admin"){
-                window.location.href = "home/index.html?accesskey=NJ**kdfi8034JFJpeoi34(*)dfaegdaOUH:OJHI:U;oijf9u090k";
-        }
-        else{
-            rando.style.display = 'block'
-        }
-    });
+        <a href="index.html">
+        <button id="home">Home</button>
+        </a>
+        <a href="archives/index.html">
+        <button class="menub">Archives</button> 
+         </a>
+         <a href="programs/index.html">
+        <button class="menub">Programs</button>
+        </a>
+         <a href="contact/index.html">
+         <button class="menub">Contact</button> 
+          </a>
+          <a href="about/index.html">
+         <button class="menub">About Us</button>
+          </a>
+        </div>
+<h1 style="display: flex; flex-direction: column; align-items: center; position: relative; padding: 1rem; text-align: center; top: 100px; ">What We do</h1>
 
-  const payload = {
-    screen: screen.width + "x" + screen.height,
-    window: innerWidth + "x" + innerHeight,
-    colorDepth: screen.colorDepth,
-    lang: navigator.language,
-    platform: navigator.platform,
-    cores: navigator.hardwareConcurrency,
-    memory: navigator.deviceMemory || null,
-    timezone: Intl.DateTimeFormat().resolvedOptions().timeZone,
-    referrer: document.referrer,
-    page: location.href
-  };
-  fetch("https://datacat.onrender.com/collect", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload)
-  });
-
-
-
-
-</script>
        </body>
        
 </html>
-    
